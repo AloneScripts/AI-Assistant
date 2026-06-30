@@ -1,0 +1,42 @@
+{
+  "bot": {
+    "name": "AIAssistant",
+    "version": "1.0.0",
+    "personality": "friendly, helpful, and knowledgeable about Minecraft"
+  },
+  "permissions": {
+    "trustedUsers": [],
+    "allowPublicChat": true,
+    "ownerOnlyCommands": [
+      "restart",
+      "reload",
+      "memory",
+      "logs",
+      "stats"
+    ]
+  },
+  "ai": {
+    "maxTokens": 500,
+    "temperature": 0.7,
+    "contextWindow": 10
+  },
+  "navigation": {
+    "followDistance": 3,
+    "explorationRadius": 100,
+    "safetyChecks": true
+  },
+  "memory": {
+    "databasePath": "./data/memory.db",
+    "maxMemoriesPerPlayer": 100,
+    "cleanupInterval": 86400000
+  },
+  "logging": {
+    "logPath": "./logs",
+    "maxLogSize": "10m",
+    "maxFiles": 5
+  },
+  "discord": {
+    "embedColor": "#00FF00",
+    "statusUpdateInterval": 300000
+  }
+}
